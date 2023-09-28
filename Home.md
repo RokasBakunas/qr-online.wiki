@@ -1,6 +1,8 @@
 # QR Code Generator Wiki
 Welcome to the QR Code Generator Wiki! Here, we'll guide you through using our online tool and delve deeper into its features. Our QR Code Generator is designed to be user-friendly and offers customization options to fit your needs.
 
+![Screenshot](https://github.com/RokasBakunas/qr-online/raw/main/image/qrcode.png)
+
 ### Table of Contents
 [Getting Started]
 
